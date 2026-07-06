@@ -1,6 +1,6 @@
 ## Yehia Barakat
 
-MSc Risk Management and Financial Engineering, Imperial College London (2026 to 2027). BEng Mechanical Engineering, Cardiff University (2:1 Hons). UK Mathematics Trust Gold Award holder across the Junior, Intermediate, and Senior Mathematical Challenges.
+MSc Risk Management and Financial Engineering, Imperial College London. BEng Mechanical Engineering. UK Mathematics Trust Gold Award holder across the Junior, Intermediate, and Senior Mathematical Challenges.
 
 I build systems that price things under uncertainty: market data pipelines, valuation models, and constrained optimisation, then test them against real, adversarial conditions rather than clean historical data. Quant research intern at CI Capital, equity research intern at EFG Holding.
 
